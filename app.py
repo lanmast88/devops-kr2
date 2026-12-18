@@ -1,3 +1,4 @@
+# KR2: Ushakov
 import os
 import socket
 
